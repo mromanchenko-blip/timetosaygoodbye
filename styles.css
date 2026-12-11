@@ -232,10 +232,22 @@ body.is-open .info-layer { pointer-events: auto; }
 .time { top: calc(454 * var(--u)); }
 .place { top: calc(558 * var(--u)); }
 
+/* «Корпус 8» — під UNIT.Core (з макета Figma) */
+.corpus {
+  position: absolute;
+  left: calc(699 * var(--u));
+  top: calc(664 * var(--u));
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: calc(46 * var(--u));
+  line-height: .97;
+  white-space: nowrap;
+}
+
 .dress {
   position: absolute;
   left: calc(701 * var(--u));
-  top: calc(700 * var(--u));
+  top: calc(788 * var(--u));
   font-weight: 400;
   font-size: calc(40 * var(--u));
   line-height: .97;
@@ -383,12 +395,18 @@ body:not(.is-intro) .intro-hit { display: none; }
   .time, .place { top: calc(486 * var(--u)); font-size: calc(34 * var(--u)); }
   .time { left: calc(30 * var(--u)); }
   .place { left: auto; right: calc(30 * var(--u)); }
+  .corpus {
+    left: auto;
+    right: calc(30 * var(--u));
+    top: calc(529 * var(--u));
+    font-size: calc(20 * var(--u));
+  }
 
   .dress {
     left: 0;
     width: 100%;
     text-align: center;
-    top: calc(537 * var(--u));
+    top: calc(577 * var(--u));
     font-size: calc(24 * var(--u));
   }
   .dress .rv { display: inline-block; }
