@@ -232,7 +232,7 @@ body.is-open .info-layer { pointer-events: auto; }
 .time { top: calc(454 * var(--u)); }
 .place { top: calc(558 * var(--u)); }
 
-/* «Корпус 8» — під UNIT.Core (з макета Figma) */
+/* «Корпус В8» — під UNIT.Core (з макета Figma) */
 .corpus {
   position: absolute;
   left: calc(699 * var(--u));

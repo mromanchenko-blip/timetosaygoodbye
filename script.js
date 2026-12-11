@@ -6,7 +6,7 @@
     startUTC: "20261211T163000Z",
     // Кінець — 21:00 за Києвом. Зміни тут і в event.ics, якщо треба.
     endUTC: "20261211T190000Z",
-    location: "UNIT.Core, корпус 8, UNIT.City, вул. Дорогожицька, 3, Київ",
+    location: "UNIT.Core, корпус В8, UNIT.City, вул. Дорогожицька, 3, Київ",
     details:
       "Дрескод: святкувати життя\n\nЯк дістатися: https://maps.app.goo.gl/BhrDpMX653HEhSPF9\n\nPOSTMEN — https://postmen.ua/",
   };
@@ -384,7 +384,7 @@
   }
 
   // Порядок і затримки проявлення (мс від старту)
-  const ORDER_DESKTOP = [0, 320, 520, 860, 1060, 1220, 1440, 1600]; // лого, 11/12, 2026, 18:30, UNIT.Core, корпус 8, дрескод ×2 — по черзі
+  const ORDER_DESKTOP = [0, 320, 520, 860, 1060, 1220, 1440, 1600]; // лого, 11/12, 2026, 18:30, UNIT.Core, корпус В8, дрескод ×2 — по черзі
   function revealInfo() {
     const now = performance.now();
     const delays = ORDER_DESKTOP;
